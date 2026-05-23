@@ -102,7 +102,7 @@ Classificateur ML d'URLs malveillantes (phishing, malware, C2) exposé via API R
 ## 📜 Certifications
 
 - 🔐 **EHE — Ethical Hacking Essentials** (EC-Council)
-- 🌐 **Cisco CCNA 200-301 Complete Guide**
+- 🌐 **Cisco CCNA 200-301 Complete Guide (Coursera)**
 - ☁️ **AWS Cloud Foundations & Operations** (labs)
 - 🔒 **Cybersecurity For Everyone** — University of Maryland (Coursera)
 
