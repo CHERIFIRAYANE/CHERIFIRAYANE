@@ -59,6 +59,21 @@ Plateforme de détection d'anomalies réseau reposant sur des microservices Pyth
 
 ---
 
+### 🔷 Movie Catalogue Platform — Application Web Conteneurisée
+
+**Stack :** Python · Django REST · Docker · Docker Compose · PostgreSQL · Redis · Elasticsearch · Nginx · Kubernetes · JWT
+
+Application Web de catalogue de films développée autour d'une API REST Django.
+
+- API REST avec authentification JWT et vérification d'adresse e-mail.
+- Architecture composée d'un backend, d'un frontend, PostgreSQL, Redis, Elasticsearch et Nginx.
+- Conteneurisation complète avec Docker et Docker Compose.
+- Configuration par variables d'environnement et health checks.
+- Préparation du déploiement avec des manifests Kubernetes.
+- Architecture pensée pour des déploiements reproductibles, une maintenance simplifiée et une évolution indépendante des services.
+
+---
+
 ### 🔷 Deep Learning Medical Image Compression
 
 **Stack :** PyTorch · CNN Autoencoder · Django REST · Docker · GitHub Actions · Chaotic Encryption
