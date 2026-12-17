@@ -18,7 +18,6 @@
 I deploy applications on Kubernetes and harden them step by step: secrets, network, workloads and CI pipelines.
 
 - 🎓 Master's student at Sorbonne Université, with an engineering degree in computer science and a cybersecurity background
-- 💼 Starting a **DevSecOps internship in March 2027**
 - 🌱 Learning Azure AKS, workload identity and Kubernetes runtime security
 - 📍 Paris area, France
 
